@@ -1,0 +1,27 @@
+pilas.Node -> a.a:
+    java.lang.Object value -> a
+    pilas.Node next -> b
+    void <init>(java.lang.Object) -> <init>
+    java.lang.Object getValue() -> a
+    void setValue(java.lang.Object) -> a
+    pilas.Node getNext() -> b
+    void setNext(pilas.Node) -> a
+pilas.StackLinked -> a.b:
+    pilas.Node top -> a
+    int size -> b
+    void <init>() -> <init>
+    void initStack(java.lang.Object) -> a
+    void push(java.lang.Object) -> b
+    java.lang.Object pop() -> a
+    java.lang.Object peek() -> b
+    boolean isEmpty() -> c
+    int size() -> d
+    int getCount() -> e
+    pilas.Node getNodeInit() -> f
+stackHandler.handler.Main -> stackHandler.handler.Main:
+    void <init>() -> <init>
+    void main(java.lang.String[]) -> main
+stackHandler.handler.SymbolValidator -> stackHandler.handler.a:
+    void <init>() -> <init>
+    boolean isBalanced(java.lang.String) -> a
+    boolean isPair(char,char) -> a
